@@ -1,0 +1,3 @@
+url: "https://blog.lumpn.de"
+plugins:
+  - jekyll-sitemap
