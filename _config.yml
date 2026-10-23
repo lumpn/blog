@@ -1,3 +1,4 @@
 url: "https://blog.lumpn.de"
 plugins:
+  - jekyll-feed
   - jekyll-sitemap
